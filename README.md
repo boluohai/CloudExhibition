@@ -1,143 +1,123 @@
-# 宿舍人物志 · 云上展厅
+<!DOCTYPE html>
+<html lang="zh‑CN">
+<head>
+    <meta charset="UTF‑8">
+    <meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+    <title>破浪新程——中国现代船舶的远航与突破｜嘉兴船文化博物馆三楼线上展厅</title>
+    <style>
+        *{margin:0;padding:0;box‑sizing:border‑box;font‑family:"Microsoft Yahei",sans‑serif;}
+        :root{--deep‑blue:#0f2b48;--silver‑gray:#e8edf2;--light‑gray:#f4f6f8;}
+        body{background‑color:var(--light‑gray);color:#222;scroll‑behavior:smooth;}
+        /* 主背景 */
+        .bg‑hero{
+            width:100%;height:100vh;
+            background‑color:var(--silver‑gray);
+            background‑image:linear‑gradient(rgba(15,43,72,0.7),rgba(15,43,72,0.4));
+            display:flex;align‑items:center;justify‑content:center;
+            text‑align:center;color:white;padding:2rem;
+        }
+        /* 侧边导航 */
+        .sidebar{
+            position:fixed;top:20vh;left:24px;z‑index:99;
+            background:rgba(255,255,255,0.85);
+            border‑radius:12px;padding:20px 16px;
+            box‑shadow:0 4px 14px rgba(15,43,72,0.15);
+        }
+        .sidebar a{display:block;margin:12px 0;color:var(--deep‑blue);text‑decoration:none;font‑size:14px;}
+        .sidebar a:hover{color:#2468a8;font‑weight:bold;}
+        /* 主内容容器 */
+        .main‑wrap{margin‑left:140px;padding:60px 40px;max‑width:1200px;}
+        .section{margin‑bottom:100px;}
+        h2{color:var(--deep‑blue);margin‑bottom:20px;font‑size:28px;border‑left:6px solid #2468a8;padding‑left:12px;}
+        .intro‑box{background:white;padding:28px 32px;border‑radius:14px;box‑shadow:0 2px 12px #00000010;margin‑bottom:48px;line‑height:1.8;font‑size:16px;}
+        .exhibit‑card{
+            background:white;border‑radius:14px;overflow:hidden;
+            box‑shadow:0 3px 16px rgba(15,43,72,0.12);
+            display:grid;grid‑template‑columns:1fr 1fr;gap:0;
+            margin‑bottom:40px;
+        }
+        .card‑pic{background‑color:#c8d8e8;min‑height:320px;display:flex;align‑items:center;justify‑content:center;color:#446;}
+        .card‑text{padding:30px;line‑height:1.7;}
+        .hover‑tip{font‑size:13px;color:#666;margin‑top:12px;font‑style:italic;}
+        footer{text‑align:center;padding:30px;color:#666;font‑size:14px;}
+    </style>
+</head>
+<body>
+<!--侧边导航栏-->
+<div class="sidebar">
+    <a href="#preface">展厅前言</a>
+    <a href="#ship‑transport">远洋运输船</a>
+    <a href="#ship‑special">特种工程船</a>
+    <a href="#ship‑cruise">国产大型邮轮</a>
+    <a href="#ship‑newenergy">新能源船舶</a>
+</div>
 
-一个 3D 虚拟展厅网站：访客以第一人称漫游展厅，19 间宿舍的青春故事以画框形式挂在墙上，点击画框即可查看文章详情。基于 Vite + TypeScript + Three.js，纯静态部署，无需后端。
+<!--首屏背景区-->
+<section class="bg‑hero">
+    <div>
+        <h1 style="font‑size:42px;margin‑bottom:16px;">破浪新程</h1>
+        <p style="font‑size:20px;">中国现代船舶的远航与突破</p>
+        <p style="margin‑top:12px;opacity:0.9;">嘉兴船文化博物馆 · 三楼线上展厅</p>
+    </div>
+</section>
 
-> 展厅主题：宿舍 PK 赛系列文章 · 青春驻留地
+<div class="main‑wrap">
+    <section id="preface" class="section">
+        <h2>展厅前言</h2>
+        <div class="intro‑box">
+            从风帆古舟到钢铁巨轮，船舶承载的探索从未停下。本展厅聚焦中国现代船舶，从远洋货轮、特种工程船到大型邮轮、绿色新能源船舶，见证中国造船工业的崛起，看见海洋科技的无限可能。
+        </div>
+    </section>
 
-**在线访问**：[https://cloud-exhibition.netlify.app](https://cloud-exhibition.netlify.app)
+    <section id="ship‑transport" class="section">
+        <h2>远洋运输船</h2>
+        <div class="exhibit‑card">
+            <div class="card‑pic">【远洋集装箱巨轮 插图占位】</div>
+            <div class="card‑text">
+                <h3>超大型集装箱船</h3>
+                <p>驰骋于全球大洋，承载国际贸易。巨轮装载上万个标准集装箱，代表中国远洋船舶建造的硬核实力，把中国制造送往世界各地。</p>
+                <div class="hover‑tip">鼠标悬浮查看船舶技术参数（交互预留）</div>
+            </div>
+        </div>
+    </section>
 
-## 功能特性
+    <section id="ship‑special" class="section">
+        <h2>特种工程船</h2>
+        <div class="exhibit‑card">
+            <div class="card‑pic">【LNG运输船 插图占位】</div>
+            <div class="card‑text">
+                <h3>LNG液化天然气运输船</h3>
+                <p>被称为造船工业“皇冠上的明珠”，可以在‑163℃超低温环境运输液化天然气，是高端高技术船舶代表。</p>
+                <div class="hover‑tip">鼠标悬浮查看船舶技术参数（交互预留）</div>
+            </div>
+        </div>
+    </section>
 
-- **3D 漫游展厅**：第一人称视角，键盘 / 触屏控制行走与转向
-- **画框展陈**：19 幅画框沿展厅两侧自动排布，点击查看宿舍故事
-- **访客计数器**：实时显示累计访客数（基于 Abacus 免费 API）
-- **移动端全面适配**：
-  - 虚拟摇杆 + 滑动转视角，支持竖屏浏览
-  - 光源降级优化（砍掉 19 盏聚光灯，用自发光 + 增强环境光替代）
-  - 微信内置浏览器兼容（横屏提示可跳过，不卡死）
-  - WebGL 支持检测，旧设备友好提示
-- **合规机制**：版权声明、隐私政策弹窗、撤下机制
-- **容错处理**：封面图加载失败自动生成占位图，加载超时自动跳入展厅
+    <section id="ship‑cruise" class="section">
+        <h2>国产大型邮轮</h2>
+        <div class="exhibit‑card">
+            <div class="card‑pic">【国产大型邮轮 黄昏航行插图占位】</div>
+            <div class="card‑text">
+                <h3>国产大型邮轮</h3>
+                <p>集齐万千制造技术于一身，集住宿、娱乐、休闲于一体。结束国外垄断，实现大型邮轮中国制造零的突破。</p>
+                <div class="hover‑tip">鼠标悬浮查看船舶技术参数（交互预留）</div>
+            </div>
+        </div>
+    </section>
 
-## 技术栈
+    <section id="ship‑newenergy" class="section">
+        <h2>新能源船舶</h2>
+        <div class="exhibit‑card">
+            <div class="card‑pic">【电动风能新能源船舶 插图占位】</div>
+            <div class="card‑text">
+                <h3>绿色新能源船舶</h3>
+                <p>电动、风能助力航运减碳。面向未来的低碳船舶，开启航运行业绿色转型新篇章。</p>
+                <div class="hover‑tip">鼠标悬浮查看船舶技术参数（交互预留）</div>
+            </div>
+        </div>
+    </section>
+</div>
 
-- **Vite 6** — 构建工具，`base: './'` 相对路径，适配任意子路径部署
-- **TypeScript 5** — 类型安全
-- **Three.js 0.170** — 3D 渲染引擎
-
-## 本地开发
-
-```bash
-npm install
-npm run dev
-```
-
-浏览器打开终端中提示的地址（默认 http://localhost:5173）。
-
-手机测试：加 `--host` 参数，手机与电脑同一 WiFi 下访问局域网地址。
-
-```bash
-npm run dev -- --host
-```
-
-## 构建与预览
-
-```bash
-npm run build     # 产物输出到 dist/
-npm run preview   # 本地预览构建产物
-```
-
-## 部署
-
-本项目为纯静态站点，支持任意静态托管平台一键部署。
-
-### Netlify（当前部署）
-
-1. 在 [Netlify](https://app.netlify.com/start) 导入仓库
-2. 构建配置自动识别：Build Command `npm run build`，Publish Directory `dist`
-3. 点击 Deploy，之后每次 push 自动重新部署
-
-### Vercel
-
-1. 在 [Vercel](https://vercel.com) 导入仓库
-2. Framework Preset 选 **Vite**，其余自动识别
-3. 点击 Deploy
-
-### GitHub Pages
-
-```bash
-npm run build
-npx gh-pages -d dist
-```
-
-项目已设置 `base: './'`（相对路径），仓库名子路径可直接访问。
-
-## 操作方式
-
-### 电脑
-
-- 点击画面锁定鼠标，移动鼠标转动视角
-- `W A S D` 或方向键移动
-- `Esc` 释放鼠标
-- 准星对准画框点击查看详情
-
-### 手机
-
-- 左下角虚拟摇杆控制移动
-- 右侧滑动控制视角
-- 对准画框轻触查看详情
-- 支持竖屏浏览，建议横屏以获得最佳体验
-- 在微信内打开可正常使用（横屏提示可跳过）
-
-## 新增 / 修改展品
-
-1. 编辑 `public/content/exhibits.json`，按格式添加一条记录：
-   ```json
-   {
-     "id": "020",
-     "title": "作品标题",
-     "author": "宿舍号",
-     "cover": "content/images/020.jpg",
-     "summary": "作品简介（200字以内）",
-     "link": "公众号原文链接"
-   }
-   ```
-2. 把封面图片放进 `public/content/images/`（建议横版 jpg，约 640x420）
-3. 封面加载失败时会自动生成带标题的占位图
-4. 重新 `npm run build` 并部署。画框沿展厅两侧墙面自动均匀排布，增删展品无需改代码
-
-## 目录结构
-
-```
-index.html                  # 入口页（canvas + UI 覆盖层 DOM）
-public/
-  content/
-    exhibits.json           # 展品数据（标题、作者、摘要、封面、原文链接）
-    images/                 # 展品封面图（001.jpg ~ 019.jpg）
-src/
-  main.ts                   # 入口：初始化场景、渲染循环、UI 绑定、访客计数
-  config.ts                 # exhibits.json 的类型定义与加载
-  visitor-counter.ts        # 访客计数器模块（Abacus API）
-  style.css                 # 全局样式
-  museum/
-    scene.ts                # 场景、灯光、雾效、渲染器（含移动端光源降级）
-    hall.ts                 # 展厅建筑：地板、墙、天花板、画框、展签
-    controls.ts             # 第一人称漫游（PC 指针锁定 + 手机摇杆）
-  ui/
-    overlay.ts              # 作品详情弹窗
-    hud.ts                  # 欢迎页、操作提示、加载进度、法律弹窗
-```
-
-## 仓库镜像
-
-| 平台 | 地址 |
-|------|------|
-| GitHub | [daka-agent/CloudExhibition](https://github.com/daka-agent/CloudExhibition) |
-| AtomGit | [dakazhang/CloudExhibition](https://atomgit.com/dakazhang/CloudExhibition) |
-
-## 许可
-
-展品内容（文章及封面图）版权归原作者所有，本展厅仅作展示用途。如需撤下任何内容，请联系仓库维护者。
-
-2026-09-01 保活更新
-
+<footer>嘉兴船文化博物馆线上三楼展厅｜学生科普作业演示版</footer>
+</body>
+</html>
