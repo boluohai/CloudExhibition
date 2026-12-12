@@ -84,7 +84,7 @@
     <section id="ship‑special" class="section">
         <h2>特种工程船</h2>
         <div class="exhibit‑card">
-            <div class="card‑pic">【LNG运输船 插图占位】</div>
+            <div class="card‑pic">【002 插图占位】</div>
             <div class="card‑text">
                 <h3>LNG液化天然气运输船</h3>
                 <p>被称为造船工业“皇冠上的明珠”，可以在‑163℃超低温环境运输液化天然气，是高端高技术船舶代表。</p>
@@ -96,7 +96,7 @@
     <section id="ship‑cruise" class="section">
         <h2>国产大型邮轮</h2>
         <div class="exhibit‑card">
-            <div class="card‑pic">【002黄昏航行插图占位】</div>
+            <div class="card‑pic">【003 插图占位】</div>
             <div class="card‑text">
                 <h3>国产大型邮轮</h3>
                 <p>集齐万千制造技术于一身，集住宿、娱乐、休闲于一体。结束国外垄断，实现大型邮轮中国制造零的突破。</p>
@@ -108,7 +108,7 @@
     <section id="ship‑newenergy" class="section">
         <h2>新能源船舶</h2>
         <div class="exhibit‑card">
-            <div class="card‑pic">【003 插图占位】</div>
+            <div class="card‑pic">【004 插图占位】</div>
             <div class="card‑text">
                 <h3>绿色新能源船舶</h3>
                 <p>电动、风能助力航运减碳。面向未来的低碳船舶，开启航运行业绿色转型新篇章。</p>
