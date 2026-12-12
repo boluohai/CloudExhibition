@@ -72,7 +72,7 @@
     <section id="ship‑transport" class="section">
         <h2>远洋运输船</h2>
         <div class="exhibit‑card">
-            <div class="card‑pic">【远洋集装箱巨轮 插图占位】</div>
+            <div class="card‑pic">【001 插图占位】</div>
             <div class="card‑text">
                 <h3>超大型集装箱船</h3>
                 <p>驰骋于全球大洋，承载国际贸易。巨轮装载上万个标准集装箱，代表中国远洋船舶建造的硬核实力，把中国制造送往世界各地。</p>
@@ -96,7 +96,7 @@
     <section id="ship‑cruise" class="section">
         <h2>国产大型邮轮</h2>
         <div class="exhibit‑card">
-            <div class="card‑pic">【国产大型邮轮 黄昏航行插图占位】</div>
+            <div class="card‑pic">【002黄昏航行插图占位】</div>
             <div class="card‑text">
                 <h3>国产大型邮轮</h3>
                 <p>集齐万千制造技术于一身，集住宿、娱乐、休闲于一体。结束国外垄断，实现大型邮轮中国制造零的突破。</p>
@@ -108,7 +108,7 @@
     <section id="ship‑newenergy" class="section">
         <h2>新能源船舶</h2>
         <div class="exhibit‑card">
-            <div class="card‑pic">【电动风能新能源船舶 插图占位】</div>
+            <div class="card‑pic">【003 插图占位】</div>
             <div class="card‑text">
                 <h3>绿色新能源船舶</h3>
                 <p>电动、风能助力航运减碳。面向未来的低碳船舶，开启航运行业绿色转型新篇章。</p>
